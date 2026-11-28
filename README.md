@@ -2,6 +2,7 @@
 <p align="center">
   <img src="./assets/hero-banner.svg" alt="Thongek 'Next' Wongpomon — IT Support to Software Developer" width="100%" />
 </p>
+ฟ
 
 <!-- Animated Typing Tagline -->
 <p align="center">
