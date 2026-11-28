@@ -745,10 +745,12 @@ async function selectFeaturedProjects(repos, pinnedNames, config, token) {
 }
 
 function renderProjectCell(card, colspan = 1) {
-  const tdOpen =
-    colspan > 1
-      ? `    <td colspan="${colspan}" valign="top">`
-      : `    <td width="50%" valign="top">`;
+  const isWide = colspan > 1;
+  const tdOpen = isWide
+    ? `    <td colspan="${colspan}" valign="top">`
+    : `    <td width="50%" valign="top">`;
+  const imgWidth = isWide ? "50%" : "100%";
+  const textP = isWide ? `<p align="center">` : `<p>`;
 
   if (card.type === "custom") {
     const subtitle = card.subtitle
@@ -759,13 +761,13 @@ function renderProjectCell(card, colspan = 1) {
       .join("\n        ");
     return `${tdOpen}
       <p align="center">
-        <img width="100%" src="${escapeAttr(card.image)}" alt="${escapeAttr(card.imageAlt)}" />
+        <img width="${imgWidth}" src="${escapeAttr(card.image)}" alt="${escapeAttr(card.imageAlt)}" />
       </p>
-      <p>
+      ${textP}
         <b>${card.title}</b>${subtitle}<br />
         ${card.description}
       </p>
-      <p>
+      ${textP}
         ${badgesHtml}
       </p>
     </td>`;
@@ -784,14 +786,14 @@ function renderProjectCell(card, colspan = 1) {
   return `${tdOpen}
       <p align="center">
         <a href="${escapeAttr(card.repoUrl)}" target="_blank">
-          <img width="100%" src="${escapeAttr(card.pinImageUrl)}" alt="${escapeAttr(card.name)}" />
+          <img width="${imgWidth}" src="${escapeAttr(card.pinImageUrl)}" alt="${escapeAttr(card.name)}" />
         </a>
       </p>
-      <p>
+      ${textP}
         <b>${card.title}</b><br />
         ${card.description}
       </p>
-      <p>
+      ${textP}
         ${badgeLines.join("\n        ")}
       </p>
     </td>`;

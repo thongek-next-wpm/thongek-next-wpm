@@ -3,6 +3,7 @@
   "statsHost": "https://github-stats-mu-nine.vercel.app",
   "excludeRepos": [
     "thongek-next-wpm",
+    "github-readme-stats",
     "MERN-Stack-Tutorial",
     "MuradIsazade777",
     "onamfc",
@@ -28,9 +29,7 @@
   },
   "featuredProjects": {
     "maxAutoPublicRepos": 5,
-    "includeForks": [
-      "github-readme-stats"
-    ],
+    "includeForks": [],
     "overrides": {
       "portfolio": {
         "title": "🖥️ Developer Portfolio — Frutiger Aero Edition",
@@ -45,16 +44,6 @@
       "workout-buddy-supabase": {
         "title": "🏋️ Workout Buddy — Supabase Edition",
         "description": "Full-stack workout tracker powered by React, Express, <b>Supabase</b> (PostgreSQL, Auth, RLS), and Google OAuth with a modern athletic dashboard."
-      },
-      "github-readme-stats": {
-        "title": "📊 Self-Hosted GitHub Metrics API",
-        "description": "A personal Vercel-hosted GitHub Readme Stats instance serving live profile analytics, top-language breakdowns, and repository pin cards.",
-        "hideLiveBadge": true,
-        "badges": [
-          { "label": "Vercel", "color": "000000", "logo": "vercel", "logoColor": "white" },
-          { "label": "Node.js", "color": "339933", "logo": "nodedotjs", "logoColor": "white" },
-          { "label": "SVG_API", "alt": "SVG API", "color": "38BDF8" }
-        ]
       }
     },
     "customCards": [

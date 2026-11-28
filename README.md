@@ -192,24 +192,6 @@
     </td>
     <td width="50%" valign="top">
       <p align="center">
-        <a href="https://github.com/thongek-next-wpm/github-readme-stats" target="_blank">
-          <img width="100%" src="https://github-stats-mu-nine.vercel.app/api/pin/?username=thongek-next-wpm&amp;repo=github-readme-stats&amp;theme=algolia&amp;bg_color=0D1117&amp;hide_border=true" alt="github-readme-stats" />
-        </a>
-      </p>
-      <p>
-        <b>📊 Self-Hosted GitHub Metrics API</b><br />
-        A personal Vercel-hosted GitHub Readme Stats instance serving live profile analytics, top-language breakdowns, and repository pin cards.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/SVG_API-38BDF8?style=flat-square" alt="SVG API" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p align="center">
         <img width="100%" src="./assets/fm-career-card.svg" alt="fm-career — Football Manager Career Tracker &amp; Stats Dashboard" />
       </p>
       <p>
@@ -222,15 +204,17 @@
         <img src="https://img.shields.io/badge/Stats-Dashboard-00AEFF?style=flat-square" alt="Stats Dashboard" />
       </p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <p align="center">
-        <img width="100%" src="./assets/ai-engine-card.svg" alt="AI Engine-Powered Systems &amp; Web Apps" />
+        <img width="50%" src="./assets/ai-engine-card.svg" alt="AI Engine-Powered Systems &amp; Web Apps" />
       </p>
-      <p>
+      <p align="center">
         <b>🤖 AI Engine-Powered Systems &amp; Web Apps</b> <sub><i>(In Active Development)</i></sub><br />
         Integrating <b>AI Engine</b> capabilities into ongoing web and workflow automation projects to deliver smarter data processing and system assistance.
       </p>
-      <p>
+      <p align="center">
         <img src="https://img.shields.io/badge/Powered_by-AI_Engine-A855F7?style=flat-square&logo=sparkles&logoColor=white" alt="Powered by AI Engine" />
         <img src="https://img.shields.io/badge/Status-In_Development-F59E0B?style=flat-square" alt="In Development" />
         <img src="https://img.shields.io/badge/Full--Stack-%26_Automation-0EA5E9?style=flat-square" alt="Full-Stack &amp; Automation" />
