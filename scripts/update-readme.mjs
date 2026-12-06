@@ -402,19 +402,90 @@ function formatRepoTitle(name) {
     .replace(/\b\w/g, (char) => char.toUpperCase());
 }
 
-function resolveLiveUrl(repo, username) {
-  const homepage = (repo.homepage || "").trim();
+function normalizeLiveUrl(rawUrl) {
+  const url = (rawUrl || "").trim();
   if (
-    homepage &&
-    /^https?:\/\//i.test(homepage) &&
-    !/^https?:\/\/github\.com\//i.test(homepage)
+    url &&
+    /^https?:\/\//i.test(url) &&
+    !/^https?:\/\/github\.com\//i.test(url)
   ) {
-    return homepage.endsWith("/") ? homepage : `${homepage}/`;
+    return url.endsWith("/") ? url : `${url}/`;
+  }
+  return null;
+}
+
+async function fetchOwnerRepos(username, token) {
+  if (token) {
+    try {
+      const res = await fetch(
+        "https://api.github.com/user/repos?per_page=100&sort=pushed&affiliation=owner",
+        { headers: buildHeaders(token) },
+      );
+      if (res.ok) {
+        const repos = await res.json();
+        if (Array.isArray(repos)) {
+          return repos.filter(
+            (r) =>
+              (r.owner?.login || "").toLowerCase() === username.toLowerCase(),
+          );
+        }
+      }
+    } catch {
+      // Fall back to public /users/:username/repos endpoint
+    }
+  }
+
+  return fetchJson(
+    `https://api.github.com/users/${encodeURIComponent(username)}/repos?per_page=100&sort=pushed&type=owner`,
+    token,
+  );
+}
+
+async function fetchDeploymentLiveUrl(username, repoName, token) {
+  const deployments = await fetchJson(
+    `https://api.github.com/repos/${encodeURIComponent(username)}/${encodeURIComponent(repoName)}/deployments?per_page=5`,
+    token,
+    { allow404: true },
+  );
+  if (!Array.isArray(deployments) || deployments.length === 0) {
+    return null;
+  }
+
+  for (const dep of deployments) {
+    const statuses = await fetchJson(
+      `https://api.github.com/repos/${encodeURIComponent(username)}/${encodeURIComponent(repoName)}/deployments/${dep.id}/statuses?per_page=5`,
+      token,
+      { allow404: true },
+    );
+    if (!Array.isArray(statuses)) continue;
+    const active = statuses.find(
+      (s) =>
+        s.state === "success" &&
+        (normalizeLiveUrl(s.environment_url) || normalizeLiveUrl(s.target_url)),
+    );
+    if (active) {
+      return (
+        normalizeLiveUrl(active.environment_url) ||
+        normalizeLiveUrl(active.target_url)
+      );
+    }
+  }
+  return null;
+}
+
+async function resolveLiveUrl(repo, username, token, override = {}) {
+  const fromOverride = normalizeLiveUrl(override?.liveUrl);
+  if (fromOverride) {
+    return fromOverride;
+  }
+  const fromHomepage = normalizeLiveUrl(repo.homepage);
+  if (fromHomepage) {
+    return fromHomepage;
   }
   if (repo.has_pages) {
     return `https://${username}.github.io/${repo.name}/`;
   }
-  return null;
+  return fetchDeploymentLiveUrl(username, repo.name, token);
 }
 
 function isGenericDescription(repo) {
@@ -579,23 +650,32 @@ function renderBadgeImg(badge) {
   return `<img src="${src}" alt="${escapeAttr(badge.alt || badge.label)}" />`;
 }
 
-function selectLiveWebsites(repos, config) {
+async function selectLiveWebsites(repos, config, token) {
   const { username, excludeRepos = [], liveWebsites = {} } = config;
   const excludeSet = new Set(excludeRepos);
   const overrides = liveWebsites.overrides || {};
+  const includePrivate = liveWebsites.includePrivate === true;
   const sites = [];
+  const seenNames = new Set();
 
   if (liveWebsites.autoDiscover !== false) {
-    for (const repo of repos) {
-      if (
-        repo.private ||
-        repo.fork ||
-        repo.archived ||
-        excludeSet.has(repo.name)
-      ) {
-        continue;
-      }
-      const liveUrl = resolveLiveUrl(repo, username);
+    const candidateRepos = repos.filter(
+      (repo) =>
+        (!repo.private || includePrivate) &&
+        !repo.fork &&
+        !repo.archived &&
+        !excludeSet.has(repo.name),
+    );
+
+    const resolvedUrls = await Promise.all(
+      candidateRepos.map((repo) =>
+        resolveLiveUrl(repo, username, token, overrides[repo.name] || {}),
+      ),
+    );
+
+    for (let i = 0; i < candidateRepos.length; i++) {
+      const repo = candidateRepos[i];
+      const liveUrl = resolvedUrls[i];
       if (!liveUrl) continue;
       const override = overrides[repo.name] || {};
       if (override.hidden) continue;
@@ -608,6 +688,7 @@ function selectLiveWebsites(repos, config) {
               `Live ${repo.language || "web"} project hosted on ${liveUrl.includes("github.io") ? "GitHub Pages" : "the web"}`,
             ));
 
+      seenNames.add(repo.name);
       sites.push({
         name: repo.name,
         order: override.order ?? 999,
@@ -615,11 +696,32 @@ function selectLiveWebsites(repos, config) {
         title: override.title || `🌐 ${escapeHtml(formatRepoTitle(repo.name))}`,
         highlights,
         liveUrl,
-        repoUrl: repo.html_url,
+        repoUrl: repo.private ? null : repo.html_url,
+        isPrivate: Boolean(repo.private),
         badgeColor:
           override.badgeColor || liveWebsites.defaultBadgeColor || "0EA5E9",
       });
     }
+  }
+
+  for (const custom of liveWebsites.customSites || []) {
+    if (!custom || custom.hidden) continue;
+    if (custom.name && seenNames.has(custom.name)) continue;
+    const liveUrl = normalizeLiveUrl(custom.liveUrl);
+    if (!liveUrl) continue;
+
+    sites.push({
+      name: custom.name || custom.title || liveUrl,
+      order: custom.order ?? 999,
+      pushedAt: custom.pushedAt || "",
+      title: custom.title || `🌐 ${escapeHtml(formatRepoTitle(custom.name || "Website"))}`,
+      highlights: custom.highlights || "Live web application",
+      liveUrl,
+      repoUrl: custom.isPrivate ? null : custom.repoUrl || null,
+      isPrivate: Boolean(custom.isPrivate),
+      badgeColor:
+        custom.badgeColor || liveWebsites.defaultBadgeColor || "0EA5E9",
+    });
   }
 
   sites.sort((a, b) => {
@@ -632,16 +734,21 @@ function selectLiveWebsites(repos, config) {
 
 function renderLiveWebsitesTable(sites) {
   const rows = sites
-    .map(
-      (site) => `  <tr>
+    .map((site) => {
+      const repoBadge = site.repoUrl
+        ? `\n      <a href="${escapeAttr(site.repoUrl)}" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="${escapeAttr(site.name)} Repository" /></a>`
+        : site.isPrivate
+          ? `\n      <img src="https://img.shields.io/badge/Private_Repo-F59E0B?style=flat-square&logo=github&logoColor=white" alt="Private Repository" />`
+          : "";
+
+      return `  <tr>
     <td><b>${site.title}</b></td>
     <td>${site.highlights}</td>
     <td align="center">
-      <a href="${escapeAttr(site.liveUrl)}" target="_blank"><img src="https://img.shields.io/badge/Live_Site-${site.badgeColor}?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit ${escapeAttr(site.name)}" /></a>
-      <a href="${escapeAttr(site.repoUrl)}" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="${escapeAttr(site.name)} Repository" /></a>
+      <a href="${escapeAttr(site.liveUrl)}" target="_blank"><img src="https://img.shields.io/badge/Live_Site-${site.badgeColor}?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit ${escapeAttr(site.name)}" /></a>${repoBadge}
     </td>
-  </tr>`,
-    )
+  </tr>`;
+    })
     .join("\n");
 
   return `<table width="100%">
@@ -712,27 +819,29 @@ async function selectFeaturedProjects(repos, pinnedNames, config, token) {
     selected.map((repo) => fetchRepoMetadata(username, repo, token)),
   );
 
-  const cards = selected.map((repo, idx) => {
-    const meta = metadataList[idx];
-    const override = overrides[repo.name] || {};
-    const liveUrl = override.hideLiveBadge
-      ? null
-      : resolveLiveUrl(repo, username);
-    const liveBadgeColor = override.liveBadgeColor || "0EA5E9";
-    const badges = detectTechBadges(repo, meta, override, Boolean(liveUrl));
+  const cards = await Promise.all(
+    selected.map(async (repo, idx) => {
+      const meta = metadataList[idx];
+      const override = overrides[repo.name] || {};
+      const liveUrl = override.hideLiveBadge
+        ? null
+        : await resolveLiveUrl(repo, username, token, override);
+      const liveBadgeColor = override.liveBadgeColor || "0EA5E9";
+      const badges = detectTechBadges(repo, meta, override, Boolean(liveUrl));
 
-    return {
-      type: "repo",
-      name: repo.name,
-      repoUrl: repo.html_url,
-      pinImageUrl: `${statsHost}/api/pin/?username=${encodeURIComponent(username)}&repo=${encodeURIComponent(repo.name)}&theme=algolia&bg_color=0D1117&hide_border=true`,
-      title: override.title || `📦 ${escapeHtml(formatRepoTitle(repo.name))}`,
-      description: pickRepoDescription(repo, meta, override),
-      liveUrl,
-      liveBadgeColor,
-      badges,
-    };
-  });
+      return {
+        type: "repo",
+        name: repo.name,
+        repoUrl: repo.html_url,
+        pinImageUrl: `${statsHost}/api/pin/?username=${encodeURIComponent(username)}&repo=${encodeURIComponent(repo.name)}&theme=algolia&bg_color=0D1117&hide_border=true`,
+        title: override.title || `📦 ${escapeHtml(formatRepoTitle(repo.name))}`,
+        description: pickRepoDescription(repo, meta, override),
+        liveUrl,
+        liveBadgeColor,
+        badges,
+      };
+    }),
+  );
 
   for (const custom of featuredProjects.customCards || []) {
     if (custom.repoName && seen.has(custom.repoName)) {
@@ -838,14 +947,11 @@ async function main() {
   const { username } = config;
 
   const [repos, pinnedNames] = await Promise.all([
-    fetchJson(
-      `https://api.github.com/users/${encodeURIComponent(username)}/repos?per_page=100&sort=pushed&type=owner`,
-      token,
-    ),
+    fetchOwnerRepos(username, token),
     fetchPinnedRepoNames(username, token),
   ]);
 
-  const liveSites = selectLiveWebsites(repos, config);
+  const liveSites = await selectLiveWebsites(repos, config, token);
   const projectCards = await selectFeaturedProjects(
     repos,
     pinnedNames,

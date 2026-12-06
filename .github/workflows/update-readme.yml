@@ -33,7 +33,7 @@ jobs:
 
       - name: Sync Live Websites and Featured Projects
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
         run: node scripts/update-readme.mjs
 
       - name: Commit and push updated README

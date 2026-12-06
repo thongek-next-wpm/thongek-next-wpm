@@ -11,6 +11,7 @@
   ],
   "liveWebsites": {
     "autoDiscover": true,
+    "includePrivate": true,
     "defaultBadgeColor": "0EA5E9",
     "overrides": {
       "portfolio": {
@@ -25,7 +26,8 @@
         "highlights": "Public European football analytics (Top 5 Leagues &amp; 3 UEFA cups) with Redis/PostgreSQL cache &amp; FDC Supercomputer",
         "badgeColor": "0EA5E9"
       }
-    }
+    },
+    "customSites": []
   },
   "featuredProjects": {
     "maxAutoPublicRepos": 5,
