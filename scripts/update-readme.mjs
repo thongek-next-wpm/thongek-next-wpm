@@ -442,33 +442,37 @@ async function fetchOwnerRepos(username, token) {
 }
 
 async function fetchDeploymentLiveUrl(username, repoName, token) {
-  const deployments = await fetchJson(
-    `https://api.github.com/repos/${encodeURIComponent(username)}/${encodeURIComponent(repoName)}/deployments?per_page=5`,
-    token,
-    { allow404: true },
-  );
-  if (!Array.isArray(deployments) || deployments.length === 0) {
-    return null;
-  }
-
-  for (const dep of deployments) {
-    const statuses = await fetchJson(
-      `https://api.github.com/repos/${encodeURIComponent(username)}/${encodeURIComponent(repoName)}/deployments/${dep.id}/statuses?per_page=5`,
+  try {
+    const deployments = await fetchJson(
+      `https://api.github.com/repos/${encodeURIComponent(username)}/${encodeURIComponent(repoName)}/deployments?per_page=5`,
       token,
       { allow404: true },
     );
-    if (!Array.isArray(statuses)) continue;
-    const active = statuses.find(
-      (s) =>
-        s.state === "success" &&
-        (normalizeLiveUrl(s.environment_url) || normalizeLiveUrl(s.target_url)),
-    );
-    if (active) {
-      return (
-        normalizeLiveUrl(active.environment_url) ||
-        normalizeLiveUrl(active.target_url)
-      );
+    if (!Array.isArray(deployments) || deployments.length === 0) {
+      return null;
     }
+
+    for (const dep of deployments) {
+      const statuses = await fetchJson(
+        `https://api.github.com/repos/${encodeURIComponent(username)}/${encodeURIComponent(repoName)}/deployments/${dep.id}/statuses?per_page=5`,
+        token,
+        { allow404: true },
+      );
+      if (!Array.isArray(statuses)) continue;
+      const active = statuses.find(
+        (s) =>
+          s.state === "success" &&
+          (normalizeLiveUrl(s.environment_url) || normalizeLiveUrl(s.target_url)),
+      );
+      if (active) {
+        return (
+          normalizeLiveUrl(active.environment_url) ||
+          normalizeLiveUrl(active.target_url)
+        );
+      }
+    }
+  } catch {
+    return null;
   }
   return null;
 }
@@ -827,7 +831,18 @@ async function selectFeaturedProjects(repos, pinnedNames, config, token) {
         ? null
         : await resolveLiveUrl(repo, username, token, override);
       const liveBadgeColor = override.liveBadgeColor || "0EA5E9";
-      const badges = detectTechBadges(repo, meta, override, Boolean(liveUrl));
+      const rawDownloadUrl = (override.downloadUrl || "").trim();
+      const downloadUrl = /^https?:\/\//i.test(rawDownloadUrl)
+        ? rawDownloadUrl
+        : null;
+      const downloadLabel = override.downloadLabel || "Download_ZIP";
+      const downloadBadgeColor = override.downloadBadgeColor || "10B981";
+      const badges = detectTechBadges(
+        repo,
+        meta,
+        override,
+        Boolean(liveUrl || downloadUrl),
+      );
 
       return {
         type: "repo",
@@ -838,6 +853,9 @@ async function selectFeaturedProjects(repos, pinnedNames, config, token) {
         description: pickRepoDescription(repo, meta, override),
         liveUrl,
         liveBadgeColor,
+        downloadUrl,
+        downloadLabel,
+        downloadBadgeColor,
         badges,
       };
     }),
@@ -886,6 +904,11 @@ function renderProjectCell(card, colspan = 1) {
   if (card.liveUrl) {
     badgeLines.push(
       `<a href="${escapeAttr(card.liveUrl)}" target="_blank"><img src="https://img.shields.io/badge/Live_Website-${card.liveBadgeColor}?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Website" /></a>`,
+    );
+  }
+  if (card.downloadUrl) {
+    badgeLines.push(
+      `<a href="${escapeAttr(card.downloadUrl)}" target="_blank"><img src="https://img.shields.io/badge/${card.downloadLabel}-${card.downloadBadgeColor}?style=flat-square&logo=github&logoColor=white" alt="Download ${escapeAttr(card.name)}" /></a>`,
     );
   }
   for (const badge of card.badges) {

@@ -56,6 +56,16 @@
       "workout-buddy-supabase": {
         "title": "🏋️ Workout Buddy — Supabase Edition",
         "description": "Full-stack workout tracker powered by React, Express, <b>Supabase</b> (PostgreSQL, Auth, RLS), and Google OAuth with a modern athletic dashboard."
+      },
+      "auto-clean": {
+        "downloadUrl": "https://github.com/thongek-next-wpm/auto-clean/archive/refs/heads/main.zip",
+        "downloadLabel": "Download_ZIP",
+        "downloadBadgeColor": "10B981"
+      },
+      "chrome-history-log": {
+        "downloadUrl": "https://github.com/thongek-next-wpm/chrome-history-log/archive/refs/heads/main.zip",
+        "downloadLabel": "Download_ZIP",
+        "downloadBadgeColor": "10B981"
       }
     },
     "customCards": [
