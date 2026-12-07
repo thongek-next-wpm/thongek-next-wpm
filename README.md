@@ -101,6 +101,22 @@
       <img src="https://img.shields.io/badge/Private_Repo-F59E0B?style=flat-square&logo=github&logoColor=white" alt="Private Repository" />
     </td>
   </tr>
+  <tr>
+    <td><b>🧹 Auto Clean</b></td>
+    <td>Windows .bat utility to safely clean Temp, Cache &amp; Recycle Bin with a real-time progress bar</td>
+    <td align="center">
+      <a href="https://github.com/thongek-next-wpm/auto-clean/archive/refs/heads/main.zip" target="_blank"><img src="https://img.shields.io/badge/Download-10B981?style=flat-square" alt="Visit auto-clean" /></a>
+      <a href="https://github.com/thongek-next-wpm/auto-clean" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="auto-clean Repository" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td><b>📜 Chrome History Log</b></td>
+    <td>Self-contained Windows batch script exporting local Chrome history to UTF-8 CSV by activity &amp; search</td>
+    <td align="center">
+      <a href="https://github.com/thongek-next-wpm/chrome-history-log/archive/refs/heads/main.zip" target="_blank"><img src="https://img.shields.io/badge/Download-10B981?style=flat-square" alt="Visit chrome-history-log" /></a>
+      <a href="https://github.com/thongek-next-wpm/chrome-history-log" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="chrome-history-log Repository" /></a>
+    </td>
+  </tr>
 </table>
 <!-- AUTO:LIVE_WEBSITES:END -->
 

@@ -711,7 +711,8 @@ async function selectLiveWebsites(repos, config, token) {
   for (const custom of liveWebsites.customSites || []) {
     if (!custom || custom.hidden) continue;
     if (custom.name && seenNames.has(custom.name)) continue;
-    const liveUrl = normalizeLiveUrl(custom.liveUrl);
+    const rawUrl = (custom.liveUrl || "").trim();
+    const liveUrl = /^https?:\/\//i.test(rawUrl) ? rawUrl : null;
     if (!liveUrl) continue;
 
     sites.push({
@@ -723,6 +724,8 @@ async function selectLiveWebsites(repos, config, token) {
       liveUrl,
       repoUrl: custom.isPrivate ? null : custom.repoUrl || null,
       isPrivate: Boolean(custom.isPrivate),
+      badgeLabel: custom.badgeLabel || "Live_Site",
+      badgeLogo: custom.badgeLogo !== undefined ? custom.badgeLogo : "googlechrome",
       badgeColor:
         custom.badgeColor || liveWebsites.defaultBadgeColor || "0EA5E9",
     });
@@ -744,12 +747,15 @@ function renderLiveWebsitesTable(sites) {
         : site.isPrivate
           ? `\n      <img src="https://img.shields.io/badge/Private_Repo-F59E0B?style=flat-square&logo=github&logoColor=white" alt="Private Repository" />`
           : "";
+      const badgeLabel = site.badgeLabel || "Live_Site";
+      const badgeLogo = site.badgeLogo !== undefined ? site.badgeLogo : "googlechrome";
+      const logoQuery = badgeLogo ? `&logo=${encodeURIComponent(badgeLogo)}&logoColor=white` : "";
 
       return `  <tr>
     <td><b>${site.title}</b></td>
     <td>${site.highlights}</td>
     <td align="center">
-      <a href="${escapeAttr(site.liveUrl)}" target="_blank"><img src="https://img.shields.io/badge/Live_Site-${site.badgeColor}?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit ${escapeAttr(site.name)}" /></a>${repoBadge}
+      <a href="${escapeAttr(site.liveUrl)}" target="_blank"><img src="https://img.shields.io/badge/${badgeLabel}-${site.badgeColor}?style=flat-square${logoQuery}" alt="Visit ${escapeAttr(site.name)}" /></a>${repoBadge}
     </td>
   </tr>`;
     })
