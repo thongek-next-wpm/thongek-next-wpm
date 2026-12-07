@@ -27,7 +27,17 @@
         "badgeColor": "0EA5E9"
       }
     },
-    "customSites": []
+    "customSites": [
+      {
+        "name": "fm-career",
+        "order": 3,
+        "title": "🎮 FM Career Hub",
+        "highlights": "Football Manager (FM) career tracker &amp; stats dashboard for managerial saves, match logs, and season progress",
+        "liveUrl": "https://fm-career-hub.vercel.app/",
+        "isPrivate": true,
+        "badgeColor": "2DDE98"
+      }
+    ]
   },
   "featuredProjects": {
     "maxAutoPublicRepos": 5,
