@@ -31,6 +31,9 @@
         "title": "📋 IMH-IT E-Service Portal",
         "highlights": "Enterprise IT e-form &amp; approval portal (ITGC-01) with A4/PDF export, Audit Tracker &amp; React + Express",
         "liveUrl": "https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals",
+        "docsUrl": "https://drive.google.com/file/d/1N10-jXsH8VQ5nKszswnJ6ft3h_KbYNHo/view?usp=drivesdk",
+        "docsLabel": "Presentation_PDF",
+        "docsColor": "EA4335",
         "badgeColor": "6366F1"
       }
     },
@@ -51,6 +54,9 @@
         "highlights": "Enterprise IT e-form &amp; approval portal (ITGC-01) with A4/PDF export, Audit Tracker &amp; React + Express",
         "liveUrl": "https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals",
         "repoUrl": "https://github.com/thongek-next-wpm/IT-eform-portal",
+        "docsUrl": "https://drive.google.com/file/d/1N10-jXsH8VQ5nKszswnJ6ft3h_KbYNHo/view?usp=drivesdk",
+        "docsLabel": "Presentation_PDF",
+        "docsColor": "EA4335",
         "badgeColor": "6366F1"
       },
       {

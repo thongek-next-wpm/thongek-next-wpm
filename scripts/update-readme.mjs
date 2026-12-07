@@ -702,6 +702,10 @@ async function selectLiveWebsites(repos, config, token) {
         liveUrl,
         repoUrl: repo.private ? null : repo.html_url,
         isPrivate: Boolean(repo.private),
+        docsUrl: override.docsUrl || null,
+        docsLabel: override.docsLabel || "Docs",
+        docsColor: override.docsColor || "EA4335",
+        docsLogo: override.docsLogo !== undefined ? override.docsLogo : "googledrive",
         badgeColor:
           override.badgeColor || liveWebsites.defaultBadgeColor || "0EA5E9",
       });
@@ -724,6 +728,10 @@ async function selectLiveWebsites(repos, config, token) {
       liveUrl,
       repoUrl: custom.isPrivate ? null : custom.repoUrl || null,
       isPrivate: Boolean(custom.isPrivate),
+      docsUrl: custom.docsUrl || null,
+      docsLabel: custom.docsLabel || "Docs",
+      docsColor: custom.docsColor || "EA4335",
+      docsLogo: custom.docsLogo !== undefined ? custom.docsLogo : "googledrive",
       badgeLabel: custom.badgeLabel || "Live_Site",
       badgeLogo: custom.badgeLogo !== undefined ? custom.badgeLogo : "googlechrome",
       badgeColor:
@@ -747,6 +755,11 @@ function renderLiveWebsitesTable(sites) {
         : site.isPrivate
           ? `\n      <img src="https://img.shields.io/badge/Private_Repo-F59E0B?style=flat-square&logo=github&logoColor=white" alt="Private Repository" />`
           : "";
+      const docsLogo = site.docsLogo !== undefined ? site.docsLogo : "googledrive";
+      const docsLogoQuery = docsLogo ? `&logo=${encodeURIComponent(docsLogo)}&logoColor=white` : "";
+      const docsBadge = site.docsUrl
+        ? `\n      <a href="${escapeAttr(site.docsUrl)}" target="_blank"><img src="https://img.shields.io/badge/${site.docsLabel || "Docs"}-${site.docsColor || "EA4335"}?style=flat-square${docsLogoQuery}" alt="${escapeAttr(site.name)} Documentation" /></a>`
+        : "";
       const badgeLabel = site.badgeLabel || "Live_Site";
       const badgeLogo = site.badgeLogo !== undefined ? site.badgeLogo : "googlechrome";
       const logoQuery = badgeLogo ? `&logo=${encodeURIComponent(badgeLogo)}&logoColor=white` : "";
@@ -755,7 +768,7 @@ function renderLiveWebsitesTable(sites) {
     <td><b>${site.title}</b></td>
     <td>${site.highlights}</td>
     <td align="center">
-      <a href="${escapeAttr(site.liveUrl)}" target="_blank"><img src="https://img.shields.io/badge/${badgeLabel}-${site.badgeColor}?style=flat-square${logoQuery}" alt="Visit ${escapeAttr(site.name)}" /></a>${repoBadge}
+      <a href="${escapeAttr(site.liveUrl)}" target="_blank"><img src="https://img.shields.io/badge/${badgeLabel}-${site.badgeColor}?style=flat-square${logoQuery}" alt="Visit ${escapeAttr(site.name)}" /></a>${repoBadge}${docsBadge}
     </td>
   </tr>`;
     })
