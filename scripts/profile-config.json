@@ -35,6 +35,16 @@
         "docsLabel": "Presentation_PDF",
         "docsColor": "EA4335",
         "badgeColor": "6366F1"
+      },
+      "OptiBoard": {
+        "order": 5,
+        "title": "📊 OptiBoard",
+        "highlights": "Executive Dashboard &amp; KPI Tracking System built with Node.js, Express &amp; PostgreSQL",
+        "liveUrl": "https://thongek-next-wpm.github.io/OptiBoard/",
+        "docsUrl": "https://drive.google.com/file/d/1C32HMq0xDJw2sUJ2YI4HUn8g6u4-3KeG/view?usp=drivesdk",
+        "docsLabel": "Presentation_PDF",
+        "docsColor": "EA4335",
+        "badgeColor": "8B5CF6"
       }
     },
     "customSites": [
@@ -60,8 +70,20 @@
         "badgeColor": "6366F1"
       },
       {
-        "name": "auto-clean",
+        "name": "OptiBoard",
         "order": 5,
+        "title": "📊 OptiBoard",
+        "highlights": "Executive Dashboard &amp; KPI Tracking System built with Node.js, Express &amp; PostgreSQL",
+        "liveUrl": "https://thongek-next-wpm.github.io/OptiBoard/",
+        "repoUrl": "https://github.com/thongek-next-wpm/OptiBoard",
+        "docsUrl": "https://drive.google.com/file/d/1C32HMq0xDJw2sUJ2YI4HUn8g6u4-3KeG/view?usp=drivesdk",
+        "docsLabel": "Presentation_PDF",
+        "docsColor": "EA4335",
+        "badgeColor": "8B5CF6"
+      },
+      {
+        "name": "auto-clean",
+        "order": 6,
         "title": "🧹 Auto Clean",
         "highlights": "Windows .bat utility to safely clean Temp, Cache &amp; Recycle Bin with a real-time progress bar",
         "liveUrl": "https://github.com/thongek-next-wpm/auto-clean/archive/refs/heads/main.zip",
@@ -72,7 +94,7 @@
       },
       {
         "name": "chrome-history-log",
-        "order": 6,
+        "order": 7,
         "title": "📜 Chrome History Log",
         "highlights": "Self-contained Windows batch script exporting local Chrome history to UTF-8 CSV by activity &amp; search",
         "liveUrl": "https://github.com/thongek-next-wpm/chrome-history-log/archive/refs/heads/main.zip",
