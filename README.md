@@ -111,6 +111,15 @@
     </td>
   </tr>
   <tr>
+    <td><b>📊 OptiBoard</b></td>
+    <td>Executive Dashboard &amp; KPI Tracking System built with Node.js, Express &amp; PostgreSQL</td>
+    <td align="center">
+      <a href="https://thongek-next-wpm.github.io/OptiBoard/" target="_blank"><img src="https://img.shields.io/badge/Live_Site-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit OptiBoard" /></a>
+      <a href="https://github.com/thongek-next-wpm/OptiBoard" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="OptiBoard Repository" /></a>
+      <a href="https://drive.google.com/file/d/1C32HMq0xDJw2sUJ2YI4HUn8g6u4-3KeG/view?usp=drivesdk" target="_blank"><img src="https://img.shields.io/badge/Presentation_PDF-EA4335?style=flat-square&logo=googledrive&logoColor=white" alt="OptiBoard Documentation" /></a>
+    </td>
+  </tr>
+  <tr>
     <td><b>🧹 Auto Clean</b></td>
     <td>Windows .bat utility to safely clean Temp, Cache &amp; Recycle Bin with a real-time progress bar</td>
     <td align="center">
