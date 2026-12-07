@@ -36,6 +36,28 @@
         "liveUrl": "https://fm-career-hub.vercel.app/",
         "isPrivate": true,
         "badgeColor": "2DDE98"
+      },
+      {
+        "name": "auto-clean",
+        "order": 4,
+        "title": "🧹 Auto Clean",
+        "highlights": "Windows .bat utility to safely clean Temp, Cache &amp; Recycle Bin with a real-time progress bar",
+        "liveUrl": "https://github.com/thongek-next-wpm/auto-clean/archive/refs/heads/main.zip",
+        "repoUrl": "https://github.com/thongek-next-wpm/auto-clean",
+        "badgeLabel": "Download",
+        "badgeLogo": "",
+        "badgeColor": "10B981"
+      },
+      {
+        "name": "chrome-history-log",
+        "order": 5,
+        "title": "📜 Chrome History Log",
+        "highlights": "Self-contained Windows batch script exporting local Chrome history to UTF-8 CSV by activity &amp; search",
+        "liveUrl": "https://github.com/thongek-next-wpm/chrome-history-log/archive/refs/heads/main.zip",
+        "repoUrl": "https://github.com/thongek-next-wpm/chrome-history-log",
+        "badgeLabel": "Download",
+        "badgeLogo": "",
+        "badgeColor": "10B981"
       }
     ]
   },
