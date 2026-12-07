@@ -25,6 +25,13 @@
         "title": "⚽ Football Data Central",
         "highlights": "Public European football analytics (Top 5 Leagues &amp; 3 UEFA cups) with Redis/PostgreSQL cache &amp; FDC Supercomputer",
         "badgeColor": "0EA5E9"
+      },
+      "IT-eform-portal": {
+        "order": 4,
+        "title": "📋 IMH-IT E-Service Portal",
+        "highlights": "Enterprise IT e-form &amp; approval portal (ITGC-01) with A4/PDF export, Audit Tracker &amp; React + Express",
+        "liveUrl": "https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals",
+        "badgeColor": "6366F1"
       }
     },
     "customSites": [
@@ -38,8 +45,17 @@
         "badgeColor": "2DDE98"
       },
       {
-        "name": "auto-clean",
+        "name": "IT-eform-portal",
         "order": 4,
+        "title": "📋 IMH-IT E-Service Portal",
+        "highlights": "Enterprise IT e-form &amp; approval portal (ITGC-01) with A4/PDF export, Audit Tracker &amp; React + Express",
+        "liveUrl": "https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals",
+        "repoUrl": "https://github.com/thongek-next-wpm/IT-eform-portal",
+        "badgeColor": "6366F1"
+      },
+      {
+        "name": "auto-clean",
+        "order": 5,
         "title": "🧹 Auto Clean",
         "highlights": "Windows .bat utility to safely clean Temp, Cache &amp; Recycle Bin with a real-time progress bar",
         "liveUrl": "https://github.com/thongek-next-wpm/auto-clean/archive/refs/heads/main.zip",
@@ -50,7 +66,7 @@
       },
       {
         "name": "chrome-history-log",
-        "order": 5,
+        "order": 6,
         "title": "📜 Chrome History Log",
         "highlights": "Self-contained Windows batch script exporting local Chrome history to UTF-8 CSV by activity &amp; search",
         "liveUrl": "https://github.com/thongek-next-wpm/chrome-history-log/archive/refs/heads/main.zip",
