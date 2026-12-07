@@ -105,7 +105,7 @@
     <td><b>📋 IMH-IT E-Service Portal</b></td>
     <td>Enterprise IT e-form &amp; approval portal (ITGC-01) with A4/PDF export, Audit Tracker &amp; React + Express</td>
     <td align="center">
-      <a href="https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals" target="_blank"><img src="https://img.shields.io/badge/Live_Site-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit IT-eform-portal" /></a>
+      <a href="https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals/" target="_blank"><img src="https://img.shields.io/badge/Live_Site-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit IT-eform-portal" /></a>
       <a href="https://github.com/thongek-next-wpm/IT-eform-portal" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="IT-eform-portal Repository" /></a>
       <a href="https://drive.google.com/file/d/1N10-jXsH8VQ5nKszswnJ6ft3h_KbYNHo/view?usp=drivesdk" target="_blank"><img src="https://img.shields.io/badge/Presentation_PDF-EA4335?style=flat-square&logo=googledrive&logoColor=white" alt="IT-eform-portal Documentation" /></a>
     </td>
