@@ -102,7 +102,7 @@
     </td>
   </tr>
   <tr>
-    <td><b>📋 IT E-Service Portal</b></td>
+    <td><b>📋 IMH-IT E-Service Portal</b></td>
     <td>Enterprise IT e-form &amp; approval portal (ITGC-01) with A4/PDF export, Audit Tracker &amp; React + Express</td>
     <td align="center">
       <a href="https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals/" target="_blank"><img src="https://img.shields.io/badge/Live_Site-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit IT-eform-portal" /></a>
