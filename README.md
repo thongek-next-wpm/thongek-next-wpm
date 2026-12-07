@@ -93,6 +93,14 @@
       <a href="https://github.com/thongek-next-wpm/football-data-central" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="football-data-central Repository" /></a>
     </td>
   </tr>
+  <tr>
+    <td><b>🎮 FM Career Hub</b></td>
+    <td>Football Manager (FM) career tracker &amp; stats dashboard for managerial saves, match logs, and season progress</td>
+    <td align="center">
+      <a href="https://fm-career-hub.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Site-2DDE98?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit fm-career" /></a>
+      <img src="https://img.shields.io/badge/Private_Repo-F59E0B?style=flat-square&logo=github&logoColor=white" alt="Private Repository" />
+    </td>
+  </tr>
 </table>
 <!-- AUTO:LIVE_WEBSITES:END -->
 
