@@ -178,6 +178,7 @@
         A self-contained batch script (collect_chrome_history.bat) that exports Google Chrome browsing history for the current local machine only to CSV files (UTF-8 with BOM), categorizes visits by activity type, and extracts search engine...
       </p>
       <p>
+        <a href="https://github.com/thongek-next-wpm/chrome-history-log/archive/refs/heads/main.zip" target="_blank"><img src="https://img.shields.io/badge/Download_ZIP-10B981?style=flat-square&logo=github&logoColor=white" alt="Download chrome-history-log" /></a>
         <img src="https://img.shields.io/badge/Windows_Batch-4D4D4D?style=flat-square" alt="Windows Batch" />
         <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell" />
       </p>
@@ -195,6 +196,7 @@
         สคริปต์ .bat สำหรับทำความสะอาดไฟล์ขยะ (Temp, Cache, และ Recycle Bin) บน Windows อย่างปลอดภัย พร้อมแถบแสดงความคืบหน้า (Progress Bar) แบบเรียลไทม์
       </p>
       <p>
+        <a href="https://github.com/thongek-next-wpm/auto-clean/archive/refs/heads/main.zip" target="_blank"><img src="https://img.shields.io/badge/Download_ZIP-10B981?style=flat-square&logo=github&logoColor=white" alt="Download auto-clean" /></a>
         <img src="https://img.shields.io/badge/Windows_Batch-4D4D4D?style=flat-square" alt="Windows Batch" />
       </p>
     </td>
