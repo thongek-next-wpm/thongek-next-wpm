@@ -102,7 +102,7 @@
     </td>
   </tr>
   <tr>
-    <td><b>📋 IT E-Service Portal</b></td>
+    <td><b>📋 IMH-IT E-Service Portal</b></td>
     <td>Enterprise IT e-form &amp; approval portal (ITGC-01) with A4/PDF export, Audit Tracker &amp; React + Express</td>
     <td align="center">
       <a href="https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals/" target="_blank"><img src="https://img.shields.io/badge/Live_Site-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit IT-eform-portal" /></a>
@@ -246,9 +246,10 @@
       </p>
       <p>
         <a href="https://thongek-next-wpm.github.io/OptiBoard/" target="_blank"><img src="https://img.shields.io/badge/Live_Website-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Website" /></a>
-        <img src="https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
       </p>
     </td>
   </tr>
@@ -264,14 +265,14 @@
         Enterprise IT e-form &amp; approval portal converting 8 official hospital forms into an online workflow with A4/PDF export and Audit Tracker.
       </p>
       <p>
-        <a href="https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals" target="_blank"><img src="https://img.shields.io/badge/Live_Website-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Website" /></a>
+        <a href="https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals/" target="_blank"><img src="https://img.shields.io/badge/Live_Website-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Website" /></a>
         <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
         <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <p align="center">
         <img width="100%" src="./assets/fm-career-card.svg" alt="fm-career — Football Manager Career Tracker &amp; Stats Dashboard" />
@@ -286,15 +287,17 @@
         <img src="https://img.shields.io/badge/Stats-Dashboard-00AEFF?style=flat-square" alt="Stats Dashboard" />
       </p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <p align="center">
-        <img width="100%" src="./assets/ai-engine-card.svg" alt="AI Engine-Powered Systems &amp; Web Apps" />
+        <img width="50%" src="./assets/ai-engine-card.svg" alt="AI Engine-Powered Systems &amp; Web Apps" />
       </p>
-      <p>
+      <p align="center">
         <b>🤖 AI Engine-Powered Systems &amp; Web Apps</b> <sub><i>(In Active Development)</i></sub><br />
         Integrating <b>AI Engine</b> capabilities into ongoing web and workflow automation projects to deliver smarter data processing and system assistance.
       </p>
-      <p>
+      <p align="center">
         <img src="https://img.shields.io/badge/Powered_by-AI_Engine-A855F7?style=flat-square&logo=sparkles&logoColor=white" alt="Powered by AI Engine" />
         <img src="https://img.shields.io/badge/Status-In_Development-F59E0B?style=flat-square" alt="In Development" />
         <img src="https://img.shields.io/badge/Full--Stack-%26_Automation-0EA5E9?style=flat-square" alt="Full-Stack &amp; Automation" />
