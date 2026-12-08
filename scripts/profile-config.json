@@ -106,7 +106,7 @@
     ]
   },
   "featuredProjects": {
-    "maxAutoPublicRepos": 5,
+    "maxAutoPublicRepos": 20,
     "includeForks": [],
     "overrides": {
       "portfolio": {
@@ -118,6 +118,18 @@
         "title": "⚽ Football Data Central (FDC Web Platform)",
         "description": "Public European football database covering Top 5 Leagues &amp; 3 UEFA competitions with React + Express architecture, Redis/PostgreSQL caching, and FDC Supercomputer (Poisson xG + Monte Carlo).",
         "liveBadgeColor": "0EA5E9"
+      },
+      "OptiBoard": {
+        "title": "📊 OptiBoard — Executive Dashboard &amp; KPI Tracker",
+        "description": "Executive Dashboard &amp; KPI Tracking System built with Node.js, Express, PostgreSQL, and modern frontend tooling.",
+        "liveUrl": "https://thongek-next-wpm.github.io/OptiBoard/",
+        "liveBadgeColor": "8B5CF6"
+      },
+      "IT-eform-portal": {
+        "title": "📋 IMH-IT E-Service Portal (ITGC-01)",
+        "description": "Enterprise IT e-form &amp; approval portal converting 8 official hospital forms into an online workflow with A4/PDF export and Audit Tracker.",
+        "liveUrl": "https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals",
+        "liveBadgeColor": "6366F1"
       },
       "workout-buddy-supabase": {
         "title": "🏋️ Workout Buddy — Supabase Edition",

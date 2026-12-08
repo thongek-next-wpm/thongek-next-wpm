@@ -236,6 +236,44 @@
     </td>
     <td width="50%" valign="top">
       <p align="center">
+        <a href="https://github.com/thongek-next-wpm/OptiBoard" target="_blank">
+          <img width="100%" src="https://github-stats-mu-nine.vercel.app/api/pin/?username=thongek-next-wpm&amp;repo=OptiBoard&amp;theme=algolia&amp;bg_color=0D1117&amp;hide_border=true" alt="OptiBoard" />
+        </a>
+      </p>
+      <p>
+        <b>📊 OptiBoard — Executive Dashboard &amp; KPI Tracker</b><br />
+        Executive Dashboard &amp; KPI Tracking System built with Node.js, Express, PostgreSQL, and modern frontend tooling.
+      </p>
+      <p>
+        <a href="https://thongek-next-wpm.github.io/OptiBoard/" target="_blank"><img src="https://img.shields.io/badge/Live_Website-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Website" /></a>
+        <img src="https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center">
+        <a href="https://github.com/thongek-next-wpm/IT-eform-portal" target="_blank">
+          <img width="100%" src="https://github-stats-mu-nine.vercel.app/api/pin/?username=thongek-next-wpm&amp;repo=IT-eform-portal&amp;theme=algolia&amp;bg_color=0D1117&amp;hide_border=true" alt="IT-eform-portal" />
+        </a>
+      </p>
+      <p>
+        <b>📋 IMH-IT E-Service Portal (ITGC-01)</b><br />
+        Enterprise IT e-form &amp; approval portal converting 8 official hospital forms into an online workflow with A4/PDF export and Audit Tracker.
+      </p>
+      <p>
+        <a href="https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals" target="_blank"><img src="https://img.shields.io/badge/Live_Website-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Website" /></a>
+        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center">
         <img width="100%" src="./assets/fm-career-card.svg" alt="fm-career — Football Manager Career Tracker &amp; Stats Dashboard" />
       </p>
       <p>
@@ -248,17 +286,15 @@
         <img src="https://img.shields.io/badge/Stats-Dashboard-00AEFF?style=flat-square" alt="Stats Dashboard" />
       </p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <p align="center">
-        <img width="50%" src="./assets/ai-engine-card.svg" alt="AI Engine-Powered Systems &amp; Web Apps" />
+        <img width="100%" src="./assets/ai-engine-card.svg" alt="AI Engine-Powered Systems &amp; Web Apps" />
       </p>
-      <p align="center">
+      <p>
         <b>🤖 AI Engine-Powered Systems &amp; Web Apps</b> <sub><i>(In Active Development)</i></sub><br />
         Integrating <b>AI Engine</b> capabilities into ongoing web and workflow automation projects to deliver smarter data processing and system assistance.
       </p>
-      <p align="center">
+      <p>
         <img src="https://img.shields.io/badge/Powered_by-AI_Engine-A855F7?style=flat-square&logo=sparkles&logoColor=white" alt="Powered by AI Engine" />
         <img src="https://img.shields.io/badge/Status-In_Development-F59E0B?style=flat-square" alt="In Development" />
         <img src="https://img.shields.io/badge/Full--Stack-%26_Automation-0EA5E9?style=flat-square" alt="Full-Stack &amp; Automation" />
@@ -315,9 +351,10 @@
     <td width="50%" align="center" valign="top">
       <h3>💻 OS, Scripting &amp; Editor</h3>
       <p>
-        <img src="https://skillicons.dev/icons?i=windows,bash,powershell,vscode" height="42" alt="Windows, Bash, PowerShell, VS Code" />
+        <img src="https://skillicons.dev/icons?i=windows,bash,powershell,vscode" height="42" alt="Windows, Bash, PowerShell, VS Code" /><br />
+        <img src="https://img.shields.io/badge/Antigravity_IDE-6366F1?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity IDE" />
       </p>
-      <sub>Windows · Bash · PowerShell · VS Code</sub>
+      <sub>Windows · Bash · PowerShell · VS Code · Antigravity IDE</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <h3>🤖 AI Tools, Engine &amp; Automation</h3>
