@@ -78,6 +78,14 @@
     <th width="25%" align="center">Links</th>
   </tr>
   <tr>
+    <td><b>🚚 SwiftRoute</b></td>
+    <td>ระบบบริหารจัดการโลจิสติกส์และขนส่งครบวงจร (Full-Stack Logistics &amp; Delivery Management System) — Live GPS Fleet Map &amp; Route Optimization, Parcel Tracking, Barcode/QR Sorting, Driver e-POD, COD &amp; KPI Dashboard, Open API &amp; Webhooks</td>
+    <td align="center">
+      <a href="https://thongek-next-wpm.github.io/SwiftRoute/" target="_blank"><img src="https://img.shields.io/badge/Live_Site-F97316?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit SwiftRoute" /></a>
+      <a href="https://github.com/thongek-next-wpm/SwiftRoute" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="SwiftRoute Repository" /></a>
+    </td>
+  </tr>
+  <tr>
     <td><b>🖥️ Developer Portfolio</b></td>
     <td>Frutiger Aero glass UI (ECO / SKY / AQUA), 3D Crystal Biosphere globe (Three.js), Vista boot screen &amp; Aero Media Player</td>
     <td align="center">
@@ -144,6 +152,30 @@
 
 <!-- AUTO:FEATURED_PROJECTS:START -->
 <table width="100%">
+  <tr>
+    <td colspan="2" valign="top">
+      <p align="center">
+        <a href="https://github.com/thongek-next-wpm/SwiftRoute" target="_blank">
+          <img width="50%" src="https://github-stats-mu-nine.vercel.app/api/pin/?username=thongek-next-wpm&amp;repo=SwiftRoute&amp;theme=algolia&amp;bg_color=0D1117&amp;hide_border=true" alt="SwiftRoute" />
+        </a>
+      </p>
+      <p align="center">
+        <b>🚚 SwiftRoute — ระบบบริหารจัดการโลจิสติกส์และขนส่งครบวงจร (Full-Stack Logistics &amp; Delivery Management System)</b><br />
+        Live GPS Fleet Map &amp; Route Optimization (Google Maps Platform API), Public Parcel Tracking, Warehouse Barcode/QR Sorting, Driver e-POD (Offline-first), COD &amp; KPI Dashboard, Open API &amp; Webhooks.
+      </p>
+      <p align="center">
+        <a href="https://thongek-next-wpm.github.io/SwiftRoute/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-F97316?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/thongek-next-wpm/SwiftRoute" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Repository" /></a>
+        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/SQLite_%2F_PostGIS-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite / PostGIS" />
+        <img src="https://img.shields.io/badge/Google_Maps_API-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps Platform API" />
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <p align="center">
