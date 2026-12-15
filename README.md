@@ -78,14 +78,6 @@
     <th width="25%" align="center">Links</th>
   </tr>
   <tr>
-    <td><b>🚚 SwiftRoute</b></td>
-    <td>ระบบบริหารจัดการโลจิสติกส์และขนส่งครบวงจร (Full-Stack Logistics &amp; Delivery Management System) — Live GPS Fleet Map &amp; Route Optimization, Parcel Tracking, Barcode/QR Sorting, Driver e-POD, COD &amp; KPI Dashboard, Open API &amp; Webhooks</td>
-    <td align="center">
-      <a href="https://thongek-next-wpm.github.io/SwiftRoute/" target="_blank"><img src="https://img.shields.io/badge/Live_Site-F97316?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit SwiftRoute" /></a>
-      <a href="https://github.com/thongek-next-wpm/SwiftRoute" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="SwiftRoute Repository" /></a>
-    </td>
-  </tr>
-  <tr>
     <td><b>🖥️ Developer Portfolio</b></td>
     <td>Frutiger Aero glass UI (ECO / SKY / AQUA), 3D Crystal Biosphere globe (Three.js), Vista boot screen &amp; Aero Media Player</td>
     <td align="center">
@@ -143,6 +135,14 @@
       <a href="https://github.com/thongek-next-wpm/chrome-history-log" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="chrome-history-log Repository" /></a>
     </td>
   </tr>
+  <tr>
+    <td><b>🌐 SwiftRoute</b></td>
+    <td>Live JavaScript project hosted on GitHub Pages</td>
+    <td align="center">
+      <a href="https://thongek-next-wpm.github.io/SwiftRoute/" target="_blank"><img src="https://img.shields.io/badge/Live_Site-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit SwiftRoute" /></a>
+      <a href="https://github.com/thongek-next-wpm/SwiftRoute" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="SwiftRoute Repository" /></a>
+    </td>
+  </tr>
 </table>
 <!-- AUTO:LIVE_WEBSITES:END -->
 
@@ -152,30 +152,6 @@
 
 <!-- AUTO:FEATURED_PROJECTS:START -->
 <table width="100%">
-  <tr>
-    <td colspan="2" valign="top">
-      <p align="center">
-        <a href="https://github.com/thongek-next-wpm/SwiftRoute" target="_blank">
-          <img width="50%" src="https://github-stats-mu-nine.vercel.app/api/pin/?username=thongek-next-wpm&amp;repo=SwiftRoute&amp;theme=algolia&amp;bg_color=0D1117&amp;hide_border=true" alt="SwiftRoute" />
-        </a>
-      </p>
-      <p align="center">
-        <b>🚚 SwiftRoute — ระบบบริหารจัดการโลจิสติกส์และขนส่งครบวงจร (Full-Stack Logistics &amp; Delivery Management System)</b><br />
-        Live GPS Fleet Map &amp; Route Optimization (Google Maps Platform API), Public Parcel Tracking, Warehouse Barcode/QR Sorting, Driver e-POD (Offline-first), COD &amp; KPI Dashboard, Open API &amp; Webhooks.
-      </p>
-      <p align="center">
-        <a href="https://thongek-next-wpm.github.io/SwiftRoute/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-F97316?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/thongek-next-wpm/SwiftRoute" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Repository" /></a>
-        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express" />
-        <img src="https://img.shields.io/badge/SQLite_%2F_PostGIS-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite / PostGIS" />
-        <img src="https://img.shields.io/badge/Google_Maps_API-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps Platform API" />
-      </p>
-    </td>
-  </tr>
   <tr>
     <td width="50%" valign="top">
       <p align="center">
@@ -268,6 +244,46 @@
     </td>
     <td width="50%" valign="top">
       <p align="center">
+        <a href="https://github.com/thongek-next-wpm/IT-eform-portal" target="_blank">
+          <img width="100%" src="https://github-stats-mu-nine.vercel.app/api/pin/?username=thongek-next-wpm&amp;repo=IT-eform-portal&amp;theme=algolia&amp;bg_color=0D1117&amp;hide_border=true" alt="IT-eform-portal" />
+        </a>
+      </p>
+      <p>
+        <b>📋 IMH-IT E-Service Portal (ITGC-01)</b><br />
+        Enterprise IT e-form &amp; approval portal converting 8 official hospital forms into an online workflow with A4/PDF export and Audit Tracker.
+      </p>
+      <p>
+        <a href="https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals/" target="_blank"><img src="https://img.shields.io/badge/Live_Website-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Website" /></a>
+        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center">
+        <a href="https://github.com/thongek-next-wpm/SwiftRoute" target="_blank">
+          <img width="100%" src="https://github-stats-mu-nine.vercel.app/api/pin/?username=thongek-next-wpm&amp;repo=SwiftRoute&amp;theme=algolia&amp;bg_color=0D1117&amp;hide_border=true" alt="SwiftRoute" />
+        </a>
+      </p>
+      <p>
+        <b>📦 SwiftRoute</b><br />
+        🚀 Live Demo (GitHub Pages): https://thongek-next-wpm.github.io/SwiftRoute/
+      </p>
+      <p>
+        <a href="https://thongek-next-wpm.github.io/SwiftRoute/" target="_blank"><img src="https://img.shields.io/badge/Live_Website-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Website" /></a>
+        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center">
         <a href="https://github.com/thongek-next-wpm/OptiBoard" target="_blank">
           <img width="100%" src="https://github-stats-mu-nine.vercel.app/api/pin/?username=thongek-next-wpm&amp;repo=OptiBoard&amp;theme=algolia&amp;bg_color=0D1117&amp;hide_border=true" alt="OptiBoard" />
         </a>
@@ -288,25 +304,6 @@
   <tr>
     <td width="50%" valign="top">
       <p align="center">
-        <a href="https://github.com/thongek-next-wpm/IT-eform-portal" target="_blank">
-          <img width="100%" src="https://github-stats-mu-nine.vercel.app/api/pin/?username=thongek-next-wpm&amp;repo=IT-eform-portal&amp;theme=algolia&amp;bg_color=0D1117&amp;hide_border=true" alt="IT-eform-portal" />
-        </a>
-      </p>
-      <p>
-        <b>📋 IMH-IT E-Service Portal (ITGC-01)</b><br />
-        Enterprise IT e-form &amp; approval portal converting 8 official hospital forms into an online workflow with A4/PDF export and Audit Tracker.
-      </p>
-      <p>
-        <a href="https://thongek-next-wpm.github.io/IT-eform-portal/?tab=approvals/" target="_blank"><img src="https://img.shields.io/badge/Live_Website-6366F1?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Website" /></a>
-        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-        <img src="https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center">
         <img width="100%" src="./assets/fm-career-card.svg" alt="fm-career — Football Manager Career Tracker &amp; Stats Dashboard" />
       </p>
       <p>
@@ -319,17 +316,15 @@
         <img src="https://img.shields.io/badge/Stats-Dashboard-00AEFF?style=flat-square" alt="Stats Dashboard" />
       </p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <p align="center">
-        <img width="50%" src="./assets/ai-engine-card.svg" alt="AI Engine-Powered Systems &amp; Web Apps" />
+        <img width="100%" src="./assets/ai-engine-card.svg" alt="AI Engine-Powered Systems &amp; Web Apps" />
       </p>
-      <p align="center">
+      <p>
         <b>🤖 AI Engine-Powered Systems &amp; Web Apps</b> <sub><i>(In Active Development)</i></sub><br />
         Integrating <b>AI Engine</b> capabilities into ongoing web and workflow automation projects to deliver smarter data processing and system assistance.
       </p>
-      <p align="center">
+      <p>
         <img src="https://img.shields.io/badge/Powered_by-AI_Engine-A855F7?style=flat-square&logo=sparkles&logoColor=white" alt="Powered by AI Engine" />
         <img src="https://img.shields.io/badge/Status-In_Development-F59E0B?style=flat-square" alt="In Development" />
         <img src="https://img.shields.io/badge/Full--Stack-%26_Automation-0EA5E9?style=flat-square" alt="Full-Stack &amp; Automation" />
